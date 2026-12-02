@@ -6,7 +6,7 @@ name: Sync fork with upstream
 # kept). If upstream and your changes conflict, the run fails and the
 # conflict needs a manual resolve — nothing is ever force-pushed.
 # Note: GitHub pauses scheduled runs on repos with no activity for 60 days;
-# any push to the repo wakes the schedule back up.
+# any push to the repo wakes the schedule back up. Schedule re-registered 2 Dec.
 # Uses the FORK_SYNC_TOKEN repo secret (a PAT with workflow scope):
 # the default GITHUB_TOKEN is a GitHub App token and cannot create/update
 # workflow files, so upstream workflow changes would fail the sync.
